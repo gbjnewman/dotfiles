@@ -5,7 +5,7 @@ local config = wezterm.config_builder()
 config.color_scheme = 'GruvboxDarkHard'
 
 -- Configure CMD only on Windows. Other platforms use WezTerm's default shell.
-if wezterm.target_triple:find('windows') then
+if wezterm.target_triple == 'x86_64-pc-windows-msvc' then
     local home = os.getenv('USERPROFILE')
 
     if home then
