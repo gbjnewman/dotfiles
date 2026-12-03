@@ -61,7 +61,7 @@ Neovim uses the shared Vim runtime in `editors/vim/`.
 
 Windows-specific helpers are kept in `windows/` and are not GNU Stow packages.
 
-- **Command Prompt:** Start CMD with `cmd.exe /k "C:\path\to\dotfiles\windows\cmd\cmdsetup.bat"`. See [Windows CMD setup](windows/cmd/README.md).
+- **Command Prompt:** See [Windows CMD setup](windows/cmd/README.md).
 - **Neovim:** Run `windows\neovim\symlink.bat` to link `editors\nvim` into `%LOCALAPPDATA%\nvim`.
 - **WezTerm:** Run `windows\wezterm\symlink.bat` to link `terminals\wezterm\.wezterm.lua` to `%USERPROFILE%\.wezterm.lua`.
 
