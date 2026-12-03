@@ -4,20 +4,19 @@ local config = wezterm.config_builder()
 
 config.color_scheme = 'GruvboxDarkHard'
 
--- Use DOTFILES_ROOT when set; otherwise use the standard clone location.
-local home = os.getenv('USERPROFILE') or os.getenv('HOME')
-local dotfiles_root = os.getenv('DOTFILES_ROOT')
+-- Configure CMD only on Windows. Other platforms use WezTerm's default shell.
+if wezterm.target_triple:find('windows') then
+    local home = os.getenv('USERPROFILE')
 
-if not dotfiles_root and home then
-    dotfiles_root = home .. '/repos/github/dotfiles'
-end
-
-if dotfiles_root then
-    config.default_prog = {
-        'cmd.exe',
-        '/k',
-        dotfiles_root .. '/windows/cmd/cmdsetup.bat',
-    }
+    if home then
+        config.default_prog = {
+            'cmd.exe',
+            '/k',
+            home .. '/repos/github/dotfiles/windows/cmd/cmdsetup.bat',
+        }
+    else
+        wezterm.log_error('USERPROFILE is not set; cannot locate the dotfiles CMD setup script.')
+    end
 end
 
 return config
