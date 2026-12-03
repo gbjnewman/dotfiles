@@ -40,13 +40,13 @@ The installer maps each package to its actual destination. It checks every packa
 | `editors/vim` | `~/.vim/` |
 | `editors/nvim` | `~/.config/nvim/` |
 | `fastfetch/` | `~/.config/fastfetch/` |
-| `multiplexers/tmux` | `~/` |
+| `multiplexers/tmux` | `~/.tmux.conf` |
 | `rss/newsboat` | `~/.newsboat/` |
-| `shells/bash` | `~/` |
+| `shells/bash` | `~/.bashrc`, `~/.bash_profile` |
 | `system/systemd` | `~/.config/systemd/user/` |
-| `system/x11` | `~/` |
+| `system/x11` | `~/.xinitrc` |
 | `terminals/alacritty` | `~/.config/alacritty/` |
-| `terminals/wezterm` | `~/` |
+| `terminals/wezterm` | `~/.wezterm.lua` |
 | `bin/` | `~/bin/` |
 
 For example, to install only Neovim manually with Stow:
