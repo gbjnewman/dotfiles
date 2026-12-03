@@ -7,18 +7,24 @@ Personal configuration and small utilities for Linux and Windows.
 | Directory | Contents |
 | --- | --- |
 | `applications/` | Fastfetch |
+| `bin/` | Personal executable commands |
 | `editors/` | Vim and Neovim |
 | `multiplexers/` | tmux |
 | `rss/` | RSS reader configuration (Newsboat) |
 | `shells/` | Bash |
 | `system/` | systemd and X11 |
 | `terminals/` | Alacritty and WezTerm |
-| `utilities/` | Executable scripts installed under `~/.local/bin` |
 | `windows/` | Command Prompt setup and Windows-specific helpers |
 
-## Linux setup
+## Installation
 
-Clone the repository to `~/repos/github/dotfiles`, install GNU Stow, and run these commands from the repository root:
+There is no required installation tool. Use the configurations you need and link them to their expected locations in your home directory.
+
+The directory layout is deliberately compatible with GNU Stow, but Stow is optional.
+
+### Optional GNU Stow setup
+
+If you choose to use Stow, run these commands from the repository root:
 
 ```sh
 stow -d shells -t "$HOME" bash
@@ -28,10 +34,10 @@ stow -d multiplexers -t "$HOME" tmux
 stow -d applications -t "$HOME" fastfetch
 stow -d rss -t "$HOME" newsboat
 stow -d system -t "$HOME" systemd x
-stow -d utilities -t "$HOME" bin
+stow -d . -t "$HOME/bin" bin
 ```
 
-Each package mirrors its home-relative paths. GNU Stow creates the links into your home directory.
+Each package mirrors its target-relative paths. For example, the `bin` package links its commands into `~/bin`.
 
 Neovim uses the shared Vim runtime in `editors/vim/.vim`.
 
