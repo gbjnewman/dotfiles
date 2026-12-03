@@ -1,15 +1,15 @@
 # Vim generated state
-editors/vim/.vim/plugged/
-editors/vim/.vim/view/
-editors/vim/.vim/swapfiles/
-editors/vim/.vim/.netrwhist
-editors/vim/.vim/*.bak
+editors/.vim/plugged/
+editors/.vim/view/
+editors/.vim/swapfiles/
+editors/.vim/.netrwhist
+editors/.vim/*.bak
 
 # Newsboat generated state
-rss/newsboat/.newsboat/cache.db
-rss/newsboat/.newsboat/queue
-rss/newsboat/.newsboat/history.search
-rss/newsboat/.newsboat/history.cmdline
+rss/.newsboat/cache.db
+rss/.newsboat/queue
+rss/.newsboat/history.search
+rss/.newsboat/history.cmdline
 
 # Optional local lf executable (do not commit binaries)
 windows/lf/lf.exe

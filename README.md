@@ -16,30 +16,32 @@ Personal configuration and small utilities for Linux and Windows.
 | `terminals/` | Alacritty and WezTerm |
 | `windows/` | Command Prompt setup and Windows-specific helpers |
 
+Each topic directory contains the files at their destination-relative paths. There are no extra per-application package directories.
+
 ## Installation
 
 There is no required installation tool. Use the configurations you need and link them to their expected locations in your home directory.
 
-The directory layout is deliberately compatible with GNU Stow, but Stow is optional.
+The layout is compatible with GNU Stow, but Stow is optional.
 
-### Optional GNU Stow setup
+### Optional GNU Stow installation
 
-If you choose to use Stow, run these commands from the repository root:
+Install GNU Stow separately, then run:
 
 ```sh
-stow -d shells -t "$HOME" bash
-stow -d terminals -t "$HOME" alacritty wezterm
-stow -d editors -t "$HOME" vim neovim
-stow -d . -t "$HOME" fastfetch
-stow -d multiplexers -t "$HOME" tmux
-stow -d rss -t "$HOME" newsboat
-stow -d system -t "$HOME" systemd x
+./install-stow.sh
+```
+
+The script checks for conflicts before creating links. It links the topic directories into `$HOME` and links the contents of `bin/` into `$HOME/bin`. It does not install packages, change system settings or require root privileges.
+
+To run Stow manually from the repository root:
+
+```sh
+stow -d . -t "$HOME" editors fastfetch multiplexers rss shells system terminals
 stow -d . -t "$HOME/bin" bin
 ```
 
-Each package mirrors its target-relative paths. For example, the `bin` package links its commands into `~/bin`.
-
-Neovim uses the shared Vim runtime in `editors/vim/.vim`.
+Neovim uses the shared Vim runtime in `editors/.vim`.
 
 ## Windows
 
