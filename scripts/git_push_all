@@ -1,0 +1,8 @@
+#!/bin/bash
+cd $HOME/repos/github/
+for folder in *; do
+  echo "----------Checking $folder----------\n\n"
+  cd "$HOME/repos/github/$folder"
+  git push
+done
+
