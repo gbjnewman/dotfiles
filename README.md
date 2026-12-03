@@ -6,9 +6,9 @@ Personal configuration and small utilities for Linux and Windows.
 
 | Directory | Contents |
 | --- | --- |
-| `applications/` | Fastfetch |
 | `bin/` | Personal executable commands |
 | `editors/` | Vim and Neovim |
+| `fastfetch/` | Fastfetch configuration |
 | `multiplexers/` | tmux |
 | `rss/` | RSS reader configuration (Newsboat) |
 | `shells/` | Bash |
@@ -30,8 +30,8 @@ If you choose to use Stow, run these commands from the repository root:
 stow -d shells -t "$HOME" bash
 stow -d terminals -t "$HOME" alacritty wezterm
 stow -d editors -t "$HOME" vim neovim
+stow -d . -t "$HOME" fastfetch
 stow -d multiplexers -t "$HOME" tmux
-stow -d applications -t "$HOME" fastfetch
 stow -d rss -t "$HOME" newsboat
 stow -d system -t "$HOME" systemd x
 stow -d . -t "$HOME/bin" bin
