@@ -6,10 +6,10 @@ editors/vim/.vim/.netrwhist
 editors/vim/.vim/*.bak
 
 # Newsboat generated state
-applications/newsboat/.newsboat/cache.db
-applications/newsboat/.newsboat/queue
-applications/newsboat/.newsboat/history.search
-applications/newsboat/.newsboat/history.cmdline
+rss/newsboat/.newsboat/cache.db
+rss/newsboat/.newsboat/queue
+rss/newsboat/.newsboat/history.search
+rss/newsboat/.newsboat/history.cmdline
 
 # Optional local lf executable (do not commit binaries)
 windows/lf/lf.exe

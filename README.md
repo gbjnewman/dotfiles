@@ -6,9 +6,10 @@ Personal configuration and small utilities for Linux and Windows.
 
 | Directory | Contents |
 | --- | --- |
-| `applications/` | Fastfetch and Newsboat |
+| `applications/` | Fastfetch |
 | `editors/` | Vim and Neovim |
 | `multiplexers/` | tmux |
+| `rss/` | RSS reader configuration (Newsboat) |
 | `shells/` | Bash |
 | `system/` | systemd and X11 |
 | `terminals/` | Alacritty and WezTerm |
@@ -24,12 +25,13 @@ stow -d shells -t "$HOME" bash
 stow -d terminals -t "$HOME" alacritty wezterm
 stow -d editors -t "$HOME" vim neovim
 stow -d multiplexers -t "$HOME" tmux
-stow -d applications -t "$HOME" fastfetch newsboat
+stow -d applications -t "$HOME" fastfetch
+stow -d rss -t "$HOME" newsboat
 stow -d system -t "$HOME" systemd x
 stow -d utilities -t "$HOME" bin
 ```
 
-Each category directory is a Stow directory; its child directories are the packages. Stow links the package contents into your home directory.
+Each package mirrors its home-relative paths. GNU Stow creates the links into your home directory.
 
 Neovim uses the shared Vim runtime in `editors/vim/.vim`.
 
