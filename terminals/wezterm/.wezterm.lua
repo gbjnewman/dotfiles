@@ -16,7 +16,7 @@ if dotfiles_root then
     config.default_prog = {
         'cmd.exe',
         '/k',
-        'call "' .. dotfiles_root .. '/windows/cmd/cmdsetup.bat"',
+        dotfiles_root .. '/windows/cmd/cmdsetup.bat',
     }
 end
 
