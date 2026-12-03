@@ -3,7 +3,7 @@ setlocal
 
 rem Resolve the repository root from this script's location.
 for %%I in ("%~dp0..\..") do set "DOTFILES_ROOT=%%~fI"
-set "NVIM_CONFIG=%DOTFILES_ROOT%\editors\.config\nvim"
+set "NVIM_CONFIG=%DOTFILES_ROOT%\editors\nvim"
 
 if not exist "%NVIM_CONFIG%\init.vim" (
     echo [dotfiles] Neovim configuration not found: "%NVIM_CONFIG%"

@@ -3,7 +3,7 @@ setlocal
 
 rem Resolve the repository root from this script's location.
 for %%I in ("%~dp0..\..") do set "DOTFILES_ROOT=%%~fI"
-set "WEZTERM_CONFIG=%DOTFILES_ROOT%\terminals\.wezterm.lua"
+set "WEZTERM_CONFIG=%DOTFILES_ROOT%\terminals\wezterm\.wezterm.lua"
 
 if not exist "%WEZTERM_CONFIG%" (
     echo [dotfiles] WezTerm configuration not found: "%WEZTERM_CONFIG%"
