@@ -1,17 +1,15 @@
-# vim generated state
-vim/.vim/plugged/
-vim/.vim/view/
-vim/.vim/swapfiles/
-vim/.vim/.netrwhist
-vim/.vim/*.bak
+# Vim generated state
+editors/vim/.vim/plugged/
+editors/vim/.vim/view/
+editors/vim/.vim/swapfiles/
+editors/vim/.vim/.netrwhist
+editors/vim/.vim/*.bak
 
 # Newsboat generated state
-newsboat/.newsboat/cache.db
-newsboat/.newsboat/queue
-newsboat/.newsboat/history.search
-newsboat/.newsboat/history.cmdline
+applications/newsboat/.newsboat/cache.db
+applications/newsboat/.newsboat/queue
+applications/newsboat/.newsboat/history.search
+applications/newsboat/.newsboat/history.cmdline
 
-# aerc local/generated configuration
-aerc/.config/aerc/accounts.conf
-aerc/.config/aerc/aerc.conf
-aerc/.config/aerc/binds.conf
+# Optional local lf executable (do not commit binaries)
+windows/lf/lf.exe

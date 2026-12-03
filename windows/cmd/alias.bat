@@ -9,8 +9,8 @@ if not exist "%DOTFILES_ROOT%\README.md" (
 )
 
 rem Load the Visual Studio C++ environment on demand.
-if exist "%DOTFILES_ROOT%\cmd\bat\vcvars.bat" (
-    doskey vc=call "%DOTFILES_ROOT%\cmd\bat\vcvars.bat"
+if exist "%DOTFILES_ROOT%\windows\cmd\vcvars.bat" (
+    doskey vc=call "%DOTFILES_ROOT%\windows\cmd\vcvars.bat"
 ) else (
     echo [dotfiles] vcvars.bat not found. The 'vc' alias was not loaded.
 )
@@ -27,15 +27,15 @@ if errorlevel 1 (
 )
 
 rem Register lf only when the integration script and executable exist.
-if exist "%DOTFILES_ROOT%\lf\lfcd.bat" (
-    if exist "%DOTFILES_ROOT%\lf\lf.exe" (
-        doskey lf=call "%DOTFILES_ROOT%\lf\lfcd.bat" $*
+if exist "%DOTFILES_ROOT%\windows\lf\lfcd.bat" (
+    if exist "%DOTFILES_ROOT%\windows\lf\lf.exe" (
+        doskey lf=call "%DOTFILES_ROOT%\windows\lf\lfcd.bat" $*
     ) else (
         where lf.exe >nul 2>&1
         if errorlevel 1 (
             echo [dotfiles] lf.exe was not found. The 'lf' alias was not loaded.
         ) else (
-            doskey lf=call "%DOTFILES_ROOT%\lf\lfcd.bat" $*
+            doskey lf=call "%DOTFILES_ROOT%\windows\lf\lfcd.bat" $*
         )
     )
 ) else (
